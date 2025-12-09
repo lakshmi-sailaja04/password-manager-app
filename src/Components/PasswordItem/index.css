@@ -1,0 +1,89 @@
+.item {
+  display: flex;
+  background-color: transparent;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 260px;
+  width: 100%;
+
+  border-radius: 5px;
+  border: 1px solid #9ba9eb;
+
+  font-family: 'Roboto';
+  padding: 6px 10px;
+  gap: 10px;
+}
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+.person-icon {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  background-color: #4a3aff;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.details-cont p {
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.delete-icon {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.delete-icon img {
+  height: 20px;
+  width: 20px;
+}
+.stars {
+  height: 15px;
+  width: 70px;
+  object-fit: contain;
+  margin-top: 4px;
+  display: block;
+}
+/* ------------------------ */
+/*     RESPONSIVE DESIGN    */
+/* ------------------------ */
+
+@media (max-width: 480px) {
+  .item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    width: 100%;
+  }
+
+  .person-icon {
+    margin-bottom: 5px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .item {
+    width: 45%;
+  }
+}
+
+@media (min-width: 769px) {
+  .item {
+    width: 30%;
+  }
+}
